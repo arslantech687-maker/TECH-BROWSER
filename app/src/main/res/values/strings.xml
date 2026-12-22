@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">DevPulse</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_stop">Stop loading</string>
+    <string name="cd_home">Home start page</string>
+    <string name="cd_tools_menu">Open developer tools menu</string>
+    <string name="cd_close_drawer">Close tools drawer</string>
+    <string name="cd_security_status">Connection security status</string>
+    <string name="cd_clear_url">Clear address bar</string>
+    <string name="cd_adblock_shield">Blocked ads and trackers</string>
+    <string name="cd_find_prev">Previous match</string>
+    <string name="cd_find_next">Next match</string>
+    <string name="cd_find_close">Close find in page</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_hero_banner">DevPulse developer browser abstract grid banner</string>
+    <string name="search_or_enter_url">Search or enter URL…</string>
+    <string name="search_tools_hint">Search tools…</string>
+    <string name="save_pw_save">Save</string>
+    <string name="save_pw_dismiss">Dismiss</string>
+    <string name="empty_list">No entries yet.</string>
+    <string name="clear_all">Clear</string>
+    <string name="close">Close</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "DevPulse",
+  "description": "Mobile developer browser with live tools drawer, request sniffer, password vault, DOM injectors, visual modes, and page inspectors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
